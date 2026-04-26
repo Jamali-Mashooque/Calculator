@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="Calculator.css">
+    
+</head>
+<body>
+    <div class="main">
+        <input id="showData" type="text" readonly>
+        <div class="row">
+            <button  onclick="Clear()" >clr</button>
+            <button onclick="Delete()" >Del</button>
+            <button onclick="AddPercent()" >%</button>
+            <button onclick="Addition('/')">/</button>
+        </div>
+        <div class="row1">
+            <button onclick="AddValue('7')">7</button>
+            <button onclick="AddValue('8')">8</button>
+            <button onclick="AddValue('9')">9</button>
+            <button onclick="Addition('*')" style="background-color: orange; ">*</button>
+        </div>
+        <div class="row2">
+            <button onclick="AddValue('4')">4</button>
+            <button onclick="AddValue('5')">5</button>
+            <button onclick="AddValue('6')">6</button>
+            <button onclick="Addition('-') "style="background-color: orange;">-</button>
+        </div>
+        <div class="row3">
+            <button onclick="AddValue('1')">1</button>
+            <button onclick="AddValue('2')">2</button>
+            <button onclick="AddValue('3')">3</button>
+            <button onclick="Addition('+')" style="background-color: orange;">+</button>
+        </div>
+        <div class="row4">
+            <button onclick="AddValue('0')">0</button>
+            <button onclick="AddValue('00')">00</button>
+            <button onclick="AddValue('.')">.</button>
+            <button onclick="Result()" style="background-color: orange;">=</button>
+        </div>
+    </div>
+    <script src="Calculator.js"></script>
+</body>
+</html>
